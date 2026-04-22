@@ -4,6 +4,17 @@ body {
     color: #171717;
 }
 
+header{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 1rem;
+}
+
+.nav-link{
+  margin-right: 1rem;
+}
+
 h1 {
     font-family: "Inter", sans-serif;
     font-weight: 800;
